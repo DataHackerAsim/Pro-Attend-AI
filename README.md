@@ -153,7 +153,7 @@ rtsp://username:password@camera_ip:port/stream
 
 ## Evaluation
 
-The system was evaluated over a 4-month semester deployment at NUST SINES using existing classroom CCTV infrastructure. Results were published at the 2026 International Conference on IT and Industrial Technologies (ICIT 2026).
+The system was evaluated over a 4-month semester deployment at NUST SINES using existing classroom CCTV infrastructure. Results were accepted for presentation at the 2026 International Conference on IT and Industrial Technologies (ICIT 2026).
 
 **Test conditions:** 29 independent classroom frames, 42 enrolled students, ~35 present per session. Images captured from ceiling-mounted CCTV at 70×70 to 110×110 px face resolution — low to moderate quality with compression artefacts, variable lighting, and partial occlusion.
 
@@ -168,7 +168,7 @@ The system was evaluated over a 4-month semester deployment at NUST SINES using 
 | F1-score (weighted avg) | 0.83 |
 | Cosine similarity threshold | 0.45 (determined empirically via ROC analysis) |
 
-**Reference:** A. Ahmed, M. S. Zafar, F. Afzal, M. Amjad, M. U. S. Khan, and S. I. A. Shah, "Benchmarking Attendance System: Facial Recognition in Real-World Case Scenarios," *2026 International Conference on IT and Industrial Technologies (ICIT)*, IEEE, 2026.
+**Reference:** A. Ahmed, M. S. Zafar, F. Afzal, M. Amjad, M. U. S. Khan, and S. I. A. Shah, "Benchmarking Attendance System: Facial Recognition in Real-World Case Scenarios," *2026 International Conference on IT and Industrial Technologies (ICIT)*, IEEE, 2026. *(Accepted)*
 
 ## Privacy
 
