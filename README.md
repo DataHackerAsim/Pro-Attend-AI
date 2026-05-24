@@ -167,6 +167,7 @@ The system was evaluated over a 4-month semester deployment at NUST SINES using 
 | Recall (weighted avg) | 0.83 |
 | F1-score (weighted avg) | 0.83 |
 | Cosine similarity threshold | 0.45 (determined empirically via ROC analysis) |
+The reported evaluation used an operating threshold of 0.45 selected through ROC analysis; the default deployment threshold (0.4) remains configurable through environment settings.
 
 **Reference:** A. Ahmed, M. S. Zafar, F. Afzal, M. Amjad, M. U. S. Khan, and S. I. A. Shah, "Benchmarking Attendance System: Facial Recognition in Real-World Case Scenarios," *2026 International Conference on IT and Industrial Technologies (ICIT)*, IEEE, 2026. *(Accepted)*
 
@@ -183,3 +184,4 @@ This repository contains **no student data, photos, or biometric embeddings**. T
 ## License
 
 MIT
+
