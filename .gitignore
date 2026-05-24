@@ -1,0 +1,42 @@
+# Database
+db.sqlite3
+db.sqlite3.backup
+
+# Student biometric data — NEVER commit
+Attendance/Models/*.npy
+media/
+instructor_photos/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Django
+*.log
+staticfiles/
+
+# ML model weights (downloaded at runtime)
+*.onnx
+
+# Internal scripts
+expo.py
+mi.py
